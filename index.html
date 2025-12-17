@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div class="welcome-screen" id="welcomeScreen">
+            <h1>🎯 Welcome to the Quiz!</h1>
+            <p>Test your knowledge with 5 exciting questions.</p>
+            <p>Click on your answer to move to the next question.</p>
+            <button class="btn" onclick="startQuiz()">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div class="quiz-screen" id="quizScreen">
+            <div class="question-container">
+                <div class="question-number" id="questionNumber">Question 1 of 5</div>
+                <div class="question" id="question">Question will appear here</div>
+            </div>
+            <div class="options" id="options">
+                <!-- Options will be inserted here by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div class="result-screen" id="resultScreen">
+            <h2>🎉 Quiz Completed!</h2>
+            <div class="score" id="score">0/5</div>
+            <div class="result-message" id="resultMessage">Great job!</div>
+            <button class="btn" onclick="restartQuiz()">Take Quiz Again</button>
+        </div>
+    </div>
+
+    
+</body>
+</html>
